@@ -1,0 +1,35 @@
+{
+  "name": "ai-ig-assistant",
+  "version": "1.0.0",
+  "description": "Instagram AI lead intelligence pipeline using Playwright, Node.js, and Google Sheets.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "auth:instagram": "node scripts/auth-instagram.js",
+    "run": "node src/index.js",
+    "run:demo": "node src/index.js --demo",
+    "doctor": "node src/doctor.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "instagram",
+    "lead-intelligence",
+    "playwright",
+    "google-sheets",
+    "automation"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@playwright/test": "^1.52.0",
+    "dotenv": "^16.4.7",
+    "googleapis": "^144.0.0",
+    "openai": "^4.90.0",
+    "p-limit": "^6.2.0",
+    "pino": "^9.6.0",
+    "pino-pretty": "^13.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,31 @@
+export const demoProfiles = [
+  {
+    username: 'growthcoach_demo',
+    profileUrl: 'https://www.instagram.com/growthcoach_demo/',
+    fullName: 'Maya Growth Coach',
+    bio: 'Business coach helping creators book more sales calls. DM "scale" for coaching.',
+    externalUrl: 'https://example.com/book',
+    followers: 18400,
+    following: 1120,
+    posts: 236,
+    category: 'Entrepreneur',
+    recentCaptions: [
+      'Three mistakes that stop creators from converting followers into leads.',
+      'Client booked 12 calls this week with a cleaner offer and better DM flow.',
+    ],
+    sourceQuery: 'business coach',
+  },
+  {
+    username: 'memes_demo',
+    profileUrl: 'https://www.instagram.com/memes_demo/',
+    fullName: 'Daily Meme Page',
+    bio: 'Parody and memes. Not accepting clients.',
+    externalUrl: '',
+    followers: 220000,
+    following: 90,
+    posts: 1200,
+    category: 'Entertainment',
+    recentCaptions: ['Tag a friend who needs this meme.'],
+    sourceQuery: 'agency owner',
+  },
+];
